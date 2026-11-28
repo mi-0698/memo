@@ -1,0 +1,29 @@
+{
+  "name": "memo",
+  "id": "com.mi-0698.memo",
+  "url": "https://mi-0698.github.io/memo/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.memo": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.memo",
+          "version": "1.0.0",
+          "displayName": "memo",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/memo/releases/download/v1.0.0/com.mi-0698.memo-1.0.0.zip",
+          "zipSHA256": "b36fbcf61aa2514dc6755b670c693c7dc105d3780a2ec18eefd058d1d5467d2c"
+        }
+      }
+    }
+  }
+}
