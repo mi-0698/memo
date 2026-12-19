@@ -1,6 +1,6 @@
 # memo
 
-Unity / VRChat tool package.
+メモを書けるコンポーネントを追加します
 
 ## Package Info
 - **Package Name**: `com.mi-0698.memo`
